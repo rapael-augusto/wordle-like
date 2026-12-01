@@ -1,6 +1,6 @@
 -- Automatically generated file.
-INSERT INTO characters (name, slug, rarity, afflatus, dmg_type, race, version)
-VALUES
+    INSERT INTO characters (name, slug, rarity, afflatus, dmg_type, race, version)
+    VALUES
 ('Ms. Radio', 'ms-radio', 2, 'Spirit', 'Mental', 'Awakened', 1.0),
 ('Door', 'door', 2, 'Intellect', 'Reality', 'Arcanist', 1.0),
 ('The Fool', 'the-fool', 3, 'Star', 'Mental', 'Arcanist', 1.0),
@@ -134,6 +134,11 @@ VALUES
 ('Everecho', 'everecho', 6, 'Mineral', 'Reality', 'Arcanist', 3.8),
 ('Cornerstone', 'cornerstone', 6, 'Mineral', 'Reality', 'Arcanist', 3.8),
 ('Hedone', 'hedone', 6, 'Mineral', 'Reality', 'Arcanist', 3.9),
-('Narcissus', 'narcissus', 6, 'Beast', 'Mental', 'Arcanist', 3.9)
+('Narcissus', 'narcissus', 6, 'Beast', 'Mental', 'Arcanist', 3.9),
+('Huntsworn Lilya', 'huntsworn-lilya', 6, 'Star', 'Reality', 'Arcanist', 4.0),
+('Drake', 'drake', 6, 'Beast', 'Mental', 'Arcanist', 4.0),
+('Glyndŵr', 'glyndwr', 4, 'Beast', 'Reality', 'Mythical Creatures', 4.0),
+('Perchta', 'perchta', 6, 'Star', 'Reality', 'Arcanist', 4.1),
+('Evelyn', 'evelyn', 6, 'Beast', 'Reality', 'Arcanist', 4.1)
 
 ON CONFLICT (slug) DO NOTHING;

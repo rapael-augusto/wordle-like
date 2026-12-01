@@ -100,6 +100,12 @@
     "startButton": "Jouer au Quiz"
   },
   "changelog": {
+    "v2.1": {
+      "date": "2026-12-01",
+      "changes": [
+        "Nouveaux personnages: Huntsword Lilya (6★, Start), Drake (6★, Beast), Glyndŵr (4★, Beast), Perchta (6★, Star) et Evelyn (6★, Beast)."
+      ]
+    },
     "v2.0": {
       "date": "2026-09-25",
       "changes": [

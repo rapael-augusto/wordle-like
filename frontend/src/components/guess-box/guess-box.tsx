@@ -81,7 +81,7 @@ export default function GuessBox({
           guessResult.race.correct ? "correct" : "incorrect"
         } ${typeAnimation} ${guessResult.race.value.length > 10 ? "small-text" : ""}`}
       >
-        {guessResult.race.value}
+        {guessResult.race.value.length > 17 ? <p></p> : <></>}{guessResult.race.value}
       </div>
     </div>
   );
