@@ -5,4 +5,5 @@ export type Race =
   | "Human"
   | "Beyond"
   | "Infected"
-  | "Unclassified";
+  | "Unclassified"
+  | "Mythical Creatures";

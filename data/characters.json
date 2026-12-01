@@ -1338,5 +1338,55 @@
     "race": "Arcanist",
     "version": 3.9,
     "slug": "narcissus"
+  },
+  {
+    "id": 142,
+    "name": "Huntsworn Lilya",
+    "rarity": 6,
+    "afflatus": "Star",
+    "dmg_type": "Reality",
+    "race": "Arcanist",
+    "version": 4.0,
+    "slug": "huntsworn-lilya"
+  },
+  {
+    "id": 143,
+    "name": "Drake",
+    "rarity": 6,
+    "afflatus": "Beast",
+    "dmg_type": "Mental",
+    "race": "Arcanist",
+    "version": 4.0,
+    "slug": "drake"
+  },
+  {
+    "id": 144,
+    "name": "Glyndŵr",
+    "rarity": 4,
+    "afflatus": "Beast",
+    "dmg_type": "Reality",
+    "race": "Mythical Creatures",
+    "version": 4.0,
+    "slug": "glyndwr"
+  },
+  {
+    "id": 145,
+    "name": "Perchta",
+    "rarity": 6,
+    "afflatus": "Star",
+    "dmg_type": "Reality",
+    "race": "Arcanist",
+    "version": 4.1,
+    "slug": "perchta"
+  },
+  {
+    "id": 146,
+    "name": "Evelyn",
+    "rarity": 6,
+    "afflatus": "Beast",
+    "dmg_type": "Reality",
+    "race": "Arcanist",
+    "version": 4.1,
+    "slug": "evelyn"
   }
 ]
